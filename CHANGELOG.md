@@ -7,6 +7,13 @@ The format is based on
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.1.0](https://github.com/terraform-google-modules/terraform-google-bootstrap/compare/v13.0.0...v13.1.0) (2026-12-03)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 in main module and sub modules ([#420](https://github.com/terraform-google-modules/terraform-google-bootstrap/issues/420)) ([0964f1e](https://github.com/terraform-google-modules/terraform-google-bootstrap/commit/0964f1e4e6bebda9edb75b2e8a87e8bf768f25bf))
+
 ## [13.0.0](https://github.com/terraform-google-modules/terraform-google-bootstrap/compare/v12.0.0...v13.0.0) (2026-08-29)
 
 
